@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 0 400 190" role="img" aria-label="DPM: mỗi tài khoản một trình duyệt riêng">
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,'Helvetica Neue',Arial,sans-serif;fill:#f6ecdf}
+.t{font-weight:800;letter-spacing:-.02em}
+.s{fill:#d3b3ae;font-weight:500}.k{fill:#62d0dc;font-weight:600}
+.w0{transform:translateX(-118px);animation:w0 5s ease-in-out infinite}@keyframes w0{0%,8%,92%,100%{transform:translateX(-14px)}35%,70%{transform:translateX(-118px)}}
+.w1{transform:translateX(118px);animation:w1 5s ease-in-out infinite}@keyframes w1{0%,8%,92%,100%{transform:translateX(14px)}35%,70%{transform:translateX(118px)}}
+.w2{transform:translateX(0px);animation:w2 5s ease-in-out infinite}@keyframes w2{0%,8%,92%,100%{transform:translateX(0px)}35%,70%{transform:translateX(0px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="card"><rect width="394" height="178" rx="16"/></clipPath>
+<g clip-path="url(#card)"><rect width="394" height="178" fill="#260d16"/>
+<g transform="translate(197 57) scale(.62) translate(-197 -76)"><g class="w0"><rect x="145" y="30" width="104" height="92" rx="9" fill="#36141f" stroke="#e2496a" stroke-width="2.5"/><path d="M145 50h104" stroke="#e2496a" stroke-width="2.5"/><circle cx="157" cy="40" r="3" fill="#e2496a"/><circle cx="167" cy="40" r="3" fill="#e2496a"/><circle cx="197" cy="76" r="10" fill="#e2496a"/><path d="M179 110a18 18 0 0 1 36 0z" fill="#e2496a"/></g><g class="w1"><rect x="145" y="30" width="104" height="92" rx="9" fill="#36141f" stroke="#62d0dc" stroke-width="2.5"/><path d="M145 50h104" stroke="#62d0dc" stroke-width="2.5"/><circle cx="157" cy="40" r="3" fill="#62d0dc"/><circle cx="167" cy="40" r="3" fill="#62d0dc"/><circle cx="197" cy="76" r="10" fill="#62d0dc"/><path d="M179 110a18 18 0 0 1 36 0z" fill="#62d0dc"/></g><g class="w2"><rect x="145" y="30" width="104" height="92" rx="9" fill="#36141f" stroke="#f6ecdf" stroke-width="2.5"/><path d="M145 50h104" stroke="#f6ecdf" stroke-width="2.5"/><circle cx="157" cy="40" r="3" fill="#f6ecdf"/><circle cx="167" cy="40" r="3" fill="#f6ecdf"/><circle cx="197" cy="76" r="10" fill="#f6ecdf"/><path d="M179 110a18 18 0 0 1 36 0z" fill="#f6ecdf"/></g></g><text class="t" x="30" y="121" font-size="26">DPM</text><text class="k" x="31" y="142" font-size="17">AI architecture docs</text><text class="s" x="31" y="162" font-size="15">Mỗi acc một trình duyệt</text>
+</g></svg>
