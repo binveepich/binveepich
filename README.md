@@ -4,7 +4,8 @@
   <a href="https://discord.gg/w6nPRPGfxW"><img src="assets/dc-shop.svg" width="50%" alt="Discord MarketAlone: shop, MMO"></a><a href="https://discord.gg/yFMvsdu5M2"><img src="assets/dc-friends.svg" width="50%" alt="Discord Friends Only: server chơi và hoạt động cùng nhau"></a>
   <a href="https://github.com/binveepich/UwU-Stydis"><img src="assets/stydis.svg" width="100%" alt="UwU-Stydis: tự động chơi OwO, có dashboard tiếng Việt"></a>
   <a href="https://github.com/binveepich/brave-multi-optimized-browser"><img src="assets/brave.svg" width="100%" alt="Brave Multi: quản lý nhiều tài khoản trên Windows, mỗi tài khoản một trình duyệt Brave riêng"></a>
-  <a href="https://github.com/binveepich/zelda-system-arch"><img src="assets/zelda.svg" width="50%" alt="Zelda System, AI architecture docs: bản thiết kế hệ thống điều phối tới 100 tài khoản Discord, làm cho khách"></a><a href="https://github.com/binveepich/DPM-arch"><img src="assets/dpm.svg" width="50%" alt="DPM (Discord Profile Manager), AI architecture docs: bản thiết kế app cho mỗi tài khoản một trình duyệt riêng, tự làm để chạy MMO qua Discord"></a>
+  <a href="https://github.com/binveepich/zelda-system-arch"><img src="assets/zelda.svg" width="100%" alt="Zelda System, AI architecture docs: hệ thống điều phối và chạy OwO Premium, tới 500 tài khoản, làm cho khách"></a>
+  <a href="https://github.com/binveepich/DPM-arch"><img src="assets/dpm.svg" width="100%" alt="DPM (Discord Profile Manager), AI architecture docs: bản thiết kế app cho mỗi tài khoản một trình duyệt riêng, tự làm để chạy MMO qua Discord"></a>
   <img src="assets/school.svg" width="100%" alt="Học viện Ngân hàng: sinh viên ngành FL02, Ngôn ngữ Anh Tài chính – Ngân hàng, chương trình chất lượng cao. Sân khấu Điện ảnh Hà Nội: từng đỗ chuyên ngành Công nghệ dựng phim, khoa Công nghệ Điện ảnh, Truyền hình.">
 </p>
 
